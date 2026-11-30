@@ -3,10 +3,7 @@
   A small Nextflow pipeline for testing. It takes a text file and makes two copies: one in UPPERCASE and one in lowercase.
 
   ## Run
-
-  ```bash
-  nextflow run main.nf --input data/hello.txt --outdir results
-  ```
+  Run it in Seqera from the Launchpad. Set these parameters in the launch form:
 
   | Parameter  | Default          | Description              |
   |------------|------------------|--------------------------|
